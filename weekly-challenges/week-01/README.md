@@ -77,7 +77,7 @@ Explain how this evidence supports your final conclusion.
 
 List any Python scripts or other files developed during the challenge.
 
-- [View Python script](scripts/solution.py)
+- [View Python script](scripts/fibonacci.py)
 
 *Remove example image references or script links if they are not applicable. Replace the filenames with your actual uploaded files.*
 
